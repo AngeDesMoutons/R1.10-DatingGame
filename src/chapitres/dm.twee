@@ -128,7 +128,7 @@
 :: DM_Pied [dm]
 <<include "DM_Haut">>
 <<if $difficile>><<set $genance += 35>><<else>><<set $interet += 10>><<set $genance += 15>><</if>>
-<div class="moi">[Image of: your foot. Not your cat. Your foot.]</div>
+<div class="moi photo"><img src="assets/images/foot.png" alt="Your foot. Not your cat. Your foot."></div>
 <div class="moi">WAIT</div>
 <div class="moi">WRONG PIC</div>
 <div class="vu">Seen</div>
@@ -142,7 +142,7 @@
 <<else>>
 	<<timed 1s>><<remove ".typing">><div class="elle">omg 😳</div>
 	<<next 1s>><div class="elle">is that ur foot</div>
-	<<next 1s>><div class="elle">ur toes look like little sausages 🌭🌭🌭 I LOVE IT</div>
+	<<next 1s>><div class="elle">I LOVE IT ❤️❤️❤️</div>
 	<<next 1s>><<include "DM_3_Choix">>
 	<</timed>>
 <</if>>

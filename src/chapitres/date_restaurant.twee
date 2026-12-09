@@ -1,6 +1,6 @@
 :: Resto_1_Arrivee [date]
 <<if $arrivee is "bus">><<set $genance += 10>><<else>><<set $genance += 5>><</if>>
-<p class="image">[Image of: a fancy restaurant. Way too fancy. The menu has no prices.]</p>
+<img class="illu" src="assets/images/restaurant.png" alt="A fancy restaurant. Way too fancy.">
 <<if $arrivee is "bus">>
 	<p>You arrive 25 minutes late. The bus driver took a little detour to drop off his cousin.</p>
 <<else>>
@@ -126,7 +126,7 @@
 :: Fin_Flambe [fin]
 <h1 class="titre-fin">FLAMBÉ 🔥</h1>
 <p class="sous-titre">You went under the table. The table did not like it.</p>
-<p class="image">[Image of: a restaurant on fire, a waiter calmly flambéing a lobster in the middle]</p>
+<img class="illu" src="assets/images/fin_flambe.png" alt="A restaurant on fire, a waiter calmly flambeing a lobster">
 <p>You hit your head on the table. The candle falls. The tablecloth catches fire. The waiter thinks it's part of the show and flambés the lobster too.</p>
 <p>The fire alarm goes off. The sprinklers turn on. Everybody is evacuated. $prenomFille goes home. Wet.</p>
 <p>The fork is still under the table.</p>
@@ -136,7 +136,7 @@
 :: Fin_Plonge [fin]
 <h1 class="titre-fin">DISHWASHER 🍽️</h1>
 <p class="sous-titre">Your vouchers expired in 2019. Your charm expired in 2018.</p>
-<p class="image">[Image of: you in front of a mountain of dirty plates]</p>
+<img class="illu" src="assets/images/fin_dishwasher.png" alt="You in front of a mountain of dirty plates">
 <p>The manager doesn't laugh. You have to wash the dishes to pay the bill. $prenomFille left 2 hours ago.</p>
 <p>You have now been washing dishes for 3 weeks. You're actually good at it. The chef offered you a job.</p>
 <<include "Boutons_Fin">>
@@ -145,7 +145,7 @@
 :: Fin_Coince [fin]
 <h1 class="titre-fin">STUCK 🚽</h1>
 <p class="sous-titre">The bathroom window was smaller than your plan.</p>
-<p class="image">[Image of: your legs sticking out of a tiny bathroom window]</p>
+<img class="illu" src="assets/images/fin_stuck.png" alt="Your legs sticking out of a tiny bathroom window">
 <p>You get stuck halfway through the window. Your legs are in the restaurant. Your head is in the street.</p>
 <p>The firefighters take 2 hours to get you out. $prenomFille filmed everything. The video has 4 million views.</p>
 <p>You are famous now. Not in a good way.</p>

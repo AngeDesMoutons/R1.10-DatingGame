@@ -30,6 +30,7 @@ jobs:
         run: |
           mkdir -p dist
           ./tweego-bin/tweego -o dist/index.html src
+          cp -r assets dist/
 
       - uses: actions/upload-pages-artifact@v3
         with:

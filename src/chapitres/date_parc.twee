@@ -1,6 +1,6 @@
 :: Parc_1_Arrivee [date]
 <<if $arrivee is "bus">><<set $genance += 10>><<else>><<set $genance += 5>><</if>>
-<p class="image">[Image of: a peaceful park. Too peaceful. Suspiciously peaceful.]</p>
+<img class="illu" src="assets/images/park.png" alt="A peaceful park. Too peaceful.">
 <<if $arrivee is "bus">>
 	<p>You arrive 25 minutes late. The bus driver took a little detour to drop off his cousin.</p>
 <<else>>
@@ -40,7 +40,7 @@
 	<</if>>
 <</if>>
 <p>Suddenly, a goose appears.</p>
-<p class="image">[Image of: a HUGE goose, staring right at you]</p>
+<img class="illu" src="assets/images/goose.png" alt="A HUGE goose, staring right at you">
 <p>It is huge. It hisses. It has clearly chosen violence.</p>
 <div class="choix">
 	[[😠 Stare back. Show it who's the boss.|Fin_Oie]]
@@ -80,7 +80,7 @@
 :: Fin_Golf [fin]
 <h1 class="titre-fin">HOLE IN ONE ⛳</h1>
 <p class="sous-titre">It wasn't grass. It was a golf course.</p>
-<p class="image">[Image of: you lying on the green, a golf ball stuck on your forehead]</p>
+<img class="illu" src="assets/images/fin_hole_in_one.png" alt="You lying on the green, a golf ball on your forehead">
 <p>You lie down and close your eyes. Peaceful. Then : FORE!</p>
 <p>A golf ball hits you right between the eyes. The golfer is thrilled : it's his first hole in one.</p>
 <p>You wake up 2 days later at the hospital. $prenomFille sent you a card. It says "get well soon, guy from the park".</p>
@@ -90,7 +90,7 @@
 :: Fin_Oie [fin]
 <h1 class="titre-fin">HONKED 🦢</h1>
 <p class="sous-titre">You chose violence. The goose chose more violence.</p>
-<p class="image">[Image of: you running for your life, a goose right behind you]</p>
+<img class="illu" src="assets/images/fin_honked.png" alt="You running for your life, a goose right behind you">
 <p>The goose chases you across the park. Then across the city. Then across the country.</p>
 <p>3 days later, you collapse at the border. The goose stands over you and says : HONK.</p>
 <p>The goose now lives in your apartment. $prenomFille follows the goose on Instagramme. Not you. The goose.</p>
