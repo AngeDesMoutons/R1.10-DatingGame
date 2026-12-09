@@ -1,7 +1,6 @@
 :: Start
 <div class="centre">
-	<h1>Simulator Dating</h1>
-	<p class="image">[Image of: logo]</p>
+	<img class="logo" src="assets/images/logo.png" alt="Simulator Dating">
 	<div class="choix">[[PLAY|Intro_Prenoms]]</div>
 </div>
 
@@ -23,6 +22,7 @@
 <p>Same girl. Same face. Completely different personality. A little bit weird.</p>
 <div class="mode">
 	<div class="choix">[[🐶 EASY : Golden Retriever Mode|DM_1_Accroche][$difficile to false]]</div>
+	<img class="gif-mode" src="assets/gifs/golden_retriever.gif" alt="A very happy golden retriever">
 	<p>She had her morning coffee. She loves everything and everyone. Probably even you. A Golden Retriever... WOOf WOOF</p>
 </div>
 <div class="mode">

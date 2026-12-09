@@ -1,5 +1,5 @@
 :: Trajet [date]
-<p class="image">[Image of: you in your best outfit, which is also your only outfit]</p>
+<img class="illu" src="assets/images/outfit.png" alt="You in your best outfit, which is also your only outfit">
 <p>It's D-Day. Your date starts in 10 minutes.</p>
 <p>How do you get there?</p>
 <div class="choix">

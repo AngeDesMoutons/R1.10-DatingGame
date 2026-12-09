@@ -1,5 +1,34 @@
+/* Couleurs du logo */
+:root {
+	--corail: #f2564a;
+	--creme: #fbe8d3;
+	--bordeaux: #8e1a2e;
+	--fond: #1a0f12;
+	--fond-barre: #241418;
+}
+
 body {
 	font-family: Arial, sans-serif;
+	background-color: var(--fond);
+	color: var(--creme);
+	accent-color: var(--corail);
+}
+
+#ui-bar {
+	background-color: var(--fond-barre);
+	border-right-color: var(--bordeaux);
+}
+
+a, .link-internal {
+	color: var(--corail);
+}
+
+a:hover, .link-internal:hover {
+	color: var(--creme);
+}
+
+h1, h2 {
+	color: var(--corail);
 }
 
 .centre {
@@ -19,28 +48,74 @@ body {
 	font-style: italic;
 }
 
+/* Illustrations des scènes et des fins */
+.illu {
+	display: block;
+	width: 100%;
+	max-width: 640px;
+	margin: 15px auto;
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+	animation: apparition 0.6s;
+}
+
+.logo {
+	display: block;
+	width: 100%;
+	max-width: 480px;
+	margin: 20px auto;
+	animation: apparition 1s;
+}
+
+/* GIF à côté du choix de difficulté */
+.gif-mode {
+	float: right;
+	width: 140px;
+	margin: 0 0 8px 12px;
+	border-radius: 8px;
+}
+
+.mode::after {
+	content: "";
+	display: block;
+	clear: both;
+}
+
+/* Photo envoyée en DM (le pied) */
+.moi.photo {
+	padding: 4px;
+}
+
+.moi.photo img {
+	display: block;
+	width: 220px;
+	max-width: 100%;
+	border-radius: 12px;
+}
+
 .choix a {
 	display: block;
 	margin: 8px 0;
 	padding: 10px;
-	border: 1px solid #555;
+	border: 1px solid var(--bordeaux);
 	border-radius: 8px;
 	text-decoration: none;
 }
 
 .choix a:hover {
-	border-color: hotpink;
+	border-color: var(--corail);
+	background-color: rgba(242, 86, 74, 0.1);
 }
 
 .mode {
-	border: 1px solid #444;
+	border: 1px solid var(--bordeaux);
 	border-radius: 8px;
 	padding: 10px;
 	margin: 10px 0;
 }
 
 .dm-haut {
-	border-bottom: 1px solid #444;
+	border-bottom: 1px solid var(--bordeaux);
 	padding: 10px;
 	margin-bottom: 10px;
 }
@@ -64,7 +139,7 @@ body {
 
 .moi {
 	margin-left: auto;
-	background-color: #3797f0;
+	background-color: var(--bordeaux);
 	color: white;
 }
 
@@ -83,15 +158,18 @@ body {
 .titre-fin {
 	text-align: center;
 	font-size: 3em;
-	color: red;
-	background-color: black;
+	color: var(--corail);
+	background-color: #000;
+	border: 2px solid var(--bordeaux);
+	border-radius: 12px;
 	padding: 10px;
 	letter-spacing: 5px;
 	animation: apparition 1s;
 }
 
 .titre-fin.bien {
-	color: hotpink;
+	color: var(--creme);
+	background-color: var(--bordeaux);
 }
 
 @keyframes apparition {
@@ -113,7 +191,7 @@ body {
 	display: inline-block;
 	margin: 5px;
 	padding: 10px 20px;
-	border: 1px solid #888;
+	border: 1px solid var(--corail);
 	border-radius: 8px;
 	text-decoration: none;
 }

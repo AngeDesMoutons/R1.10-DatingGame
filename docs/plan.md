@@ -57,5 +57,7 @@ Attention : les retours à la ligne ne s'affichent pas, il faut mettre le texte 
 
 - [ ] Les easter eggs sur les prénoms (dont "Dem") et la blague de la banque
 - [ ] Une image drôle pour la photo de profil
-- [ ] Remplacer les `[Image of: ...]` par les vraies images, ajouter les sons
+- [x] Remplacer les `[Image of: ...]` par les vraies images (dans `assets/images` et `assets/gifs`, copiées dans `dist/` par le build)
+- [ ] Ajouter les sons
+- [ ] Images manquantes : GIF du mode difficile, fin GHOSTED
 - [ ] Un compteur de fins débloquées (avec memorize)
